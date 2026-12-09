@@ -77,8 +77,7 @@
               "title": "计划清单"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -257,7 +256,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "676e132f87131c50",
+  "active": "1c454fc2700957cf",
   "lastOpenFiles": [
     "计划清单.md",
     "个人收藏/SSS/Heiliaowang.md",
