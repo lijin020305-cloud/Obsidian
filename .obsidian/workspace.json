@@ -78,7 +78,7 @@
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -257,10 +257,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "42ce2771112e5624",
+  "active": "676e132f87131c50",
   "lastOpenFiles": [
-    "个人收藏/SSS/Heiliaowang.md",
     "计划清单.md",
+    "个人收藏/SSS/Heiliaowang.md",
     "问题汇总115.md",
     "上海思维/Opitor/Opitor密钥.md",
     "上海思维/Opitor/Opitor本地预览prompt.md",
