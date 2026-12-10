@@ -4,6 +4,7 @@ Android System WebView：94.0.4606.85
 去GitHub找能直接使用或二次开发的开源项目，确认是否还在维护部署是否麻烦、哪些功能可以复用。
 最后告诉我:应该直接用、基于现有项目改，还是自己开发，并给出最简单的MVP方案。等我确认后再动手。
 
+SSH 超时最可能是临时规则开到了错误的出口 IP。这个 Mac 走 HTTP 代理时，查询到的公网 IP 和 SSH 直连出口不同；我上次用 `curl --noproxy '*'` 查到真实 SSH 出口后，才成功连接。加 `known_hosts` 指纹只影响连通后的主机身份验证，解决不了端口超时；而 `adjutant-staging` 别名使用的是 `~/.ssh/known_hosts-staging`。
 
 
 
