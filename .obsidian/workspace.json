@@ -63,7 +63,8 @@
               "title": "计划清单"
             }
           }
-        ]
+        ],
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -243,12 +244,12 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "ca97fb9876a418e5",
+  "active": "42ce2771112e5624",
   "lastOpenFiles": [
+    "上海思维/Opitor/Opitor密钥.md",
     "个人收藏/SSS/Heiliaowang.md",
     "计划清单.md",
     "工作收纳.md",
-    "上海思维/Opitor/Opitor密钥.md",
     "问题汇总115.md",
     "上海思维/Opitor/Opitor本地预览prompt.md",
     "上海思维/Opitor/Opitor prompt.md",
