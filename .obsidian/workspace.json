@@ -106,7 +106,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -285,8 +285,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "6f6dfbfe6389e08b",
+  "active": "f5f0c4dba079a7ab",
   "lastOpenFiles": [
+    "个人情况.md",
     "工作收纳.md",
     "请问请问.md",
     "计划清单.md",
@@ -301,7 +302,6 @@
     "日报.md",
     "日报prompt.md",
     "未命名.md",
-    "个人情况.md",
     "opitor prompt",
     "opitor prompt/staging部署.md",
     "上海思维/Opitor/Opitor本地预览prompt.md",
