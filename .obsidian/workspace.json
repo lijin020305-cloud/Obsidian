@@ -50,20 +50,6 @@
             }
           },
           {
-            "id": "77bdca2f1067a932",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "opitor prompt/IOS发包.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "IOS发包"
-            }
-          },
-          {
             "id": "cfecc2847c2ba655",
             "type": "leaf",
             "state": {
@@ -75,6 +61,20 @@
               },
               "icon": "lucide-file",
               "title": "工作收纳"
+            }
+          },
+          {
+            "id": "c63cd942faee2d9f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "opitor prompt/IOS发包.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "IOS发包"
             }
           }
         ],
@@ -260,6 +260,7 @@
   "active": "f5f0c4dba079a7ab",
   "lastOpenFiles": [
     "工作收纳.md",
+    "opitor prompt/IOS发包.md",
     "计划清单.md",
     "个人情况.md",
     "问题汇总115.md",
@@ -270,7 +271,6 @@
     "个人收藏/SSS/留存.md",
     "个人收藏/SSS/AAA.md",
     "上海思维/Opitor/Opitor密钥.md",
-    "opitor prompt/IOS发包.md",
     "请问请问.md",
     "健身计划.md",
     "规划草稿.md",
