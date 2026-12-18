@@ -78,7 +78,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -257,8 +257,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "02a2dd5ba8890b05",
+  "active": "f5f0c4dba079a7ab",
   "lastOpenFiles": [
+    "工作收纳.md",
     "计划清单.md",
     "个人情况.md",
     "问题汇总115.md",
@@ -270,7 +271,6 @@
     "个人收藏/SSS/AAA.md",
     "上海思维/Opitor/Opitor密钥.md",
     "opitor prompt/IOS发包.md",
-    "工作收纳.md",
     "请问请问.md",
     "健身计划.md",
     "规划草稿.md",
