@@ -91,7 +91,8 @@
               "title": "工作收纳"
             }
           }
-        ]
+        ],
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -270,8 +271,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "676e132f87131c50",
+  "active": "f5f0c4dba079a7ab",
   "lastOpenFiles": [
+    "问题汇总115.md",
     "个人收藏/SSS/X.md",
     "个人收藏/SSS/pic.md",
     "个人收藏/SSS/Web AA.md",
@@ -280,7 +282,6 @@
     "个人收藏/SSS/Heiliaowang.md",
     "上海思维/Opitor/Opitor密钥.md",
     "计划清单.md",
-    "问题汇总115.md",
     "opitor prompt/IOS发包.md",
     "个人情况.md",
     "工作收纳.md",
