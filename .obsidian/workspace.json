@@ -106,7 +106,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 6
       }
     ],
     "direction": "vertical"
@@ -285,8 +285,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "f5f0c4dba079a7ab",
+  "active": "6e7c6317811bffa7",
   "lastOpenFiles": [
+    "计划清单.md",
     "英语学习/1221.md",
     "英语学习/阅读.md",
     "未命名",
@@ -295,7 +296,6 @@
     "问题汇总115.md",
     "个人收藏/SSS/Heiliaowang.md",
     "Pasted image 20261221101346.png",
-    "计划清单.md",
     "工作收纳.md",
     "opitor prompt/文件预览器的备份prompt.md",
     "个人情况.md",

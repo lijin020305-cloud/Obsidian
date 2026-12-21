@@ -2,3 +2,8 @@
 
 
 /Users/edy/Desktop/MyOptio-local-backup-20261220-010557/restore-local-changes.sh
+
+
+已把附件相关改动从项目工作区移除，并备份到仓库外：
+
+`/Users/edy/.codex/local-runtime/opitor/attachment-worktree-backup-20261221-151654`
