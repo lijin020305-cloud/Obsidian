@@ -8,20 +8,6 @@
         "type": "tabs",
         "children": [
           {
-            "id": "1359f96525574a5b",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "个人收藏/SSS/Heiliaowang.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Heiliaowang"
-            }
-          },
-          {
             "id": "676e132f87131c50",
             "type": "leaf",
             "state": {
@@ -61,6 +47,20 @@
               },
               "icon": "lucide-file",
               "title": "计划清单"
+            }
+          },
+          {
+            "id": "9898eb7aa2baa5c7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:/Users/edy/Desktop/外贸/2026-12-13内容总结(1).md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2026-12-13内容总结(1)"
             }
           },
           {
@@ -299,15 +299,16 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "f5f0c4dba079a7ab",
+  "active": "9898eb7aa2baa5c7",
   "lastOpenFiles": [
+    "工作收纳.md",
+    "英语学习/阅读.md",
     "问题汇总115.md",
     "个人收藏/SSS/Heiliaowang.md",
+    "file:/Users/edy/Desktop/外贸/2026-12-13内容总结(1).md",
     "计划清单.md",
-    "工作收纳.md",
     "opitor prompt/文件预览器的备份prompt.md",
     "英语学习/1221.md",
-    "英语学习/阅读.md",
     "未命名",
     "英语学习/英语初级单词汇.md",
     "opitor prompt/IOS发包.md",
@@ -329,7 +330,6 @@
     "未命名.md",
     "opitor prompt",
     "opitor prompt/staging部署.md",
-    "上海思维/Opitor/Opitor本地预览prompt.md",
     "Pasted image 20261020171859.png",
     "个人留存/juan",
     "个人留存",
