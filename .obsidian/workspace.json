@@ -120,7 +120,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -299,10 +299,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "676e132f87131c50",
+  "active": "f5f0c4dba079a7ab",
   "lastOpenFiles": [
-    "个人收藏/SSS/Heiliaowang.md",
     "问题汇总115.md",
+    "个人收藏/SSS/Heiliaowang.md",
     "计划清单.md",
     "工作收纳.md",
     "opitor prompt/文件预览器的备份prompt.md",
