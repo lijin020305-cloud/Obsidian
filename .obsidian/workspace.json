@@ -69,12 +69,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "工作收纳.md",
+                "file": "opitor prompt/IOS发包.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "工作收纳"
+              "title": "IOS发包"
             }
           },
           {
@@ -120,7 +120,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -299,35 +299,35 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "f5f0c4dba079a7ab",
+  "active": "cfecc2847c2ba655",
   "lastOpenFiles": [
-    "计划清单.md",
-    "file:/Users/edy/Desktop/外贸/Opitor 本地资料/prototypes/ai-customer-service-share/README.md",
-    "opitor prompt/文件预览器的备份prompt.md",
-    "opitor prompt/call-livekit分支prompt.md",
     "opitor prompt/staging部署.md",
+    "opitor prompt/文件预览器的备份prompt.md",
+    "工作收纳.md",
+    "个人情况.md",
+    "规划草稿.md",
+    "计划清单.md",
+    "竞品调研.md",
+    "请问请问.md",
     "问题汇总115.md",
+    "A.md",
+    "commit+push prompt.md",
+    "okr.md",
+    "onboarding.md",
+    "Pasted image 20261221101346.png",
+    "file:/Users/edy/Desktop/外贸/Opitor 本地资料/prototypes/ai-customer-service-share/AI客服对话配置-同类产品调研.md",
+    "opitor prompt/call-livekit分支prompt.md",
+    "file:/Users/edy/Desktop/外贸/Opitor 本地资料/prototypes/ai-customer-service-share/README.md",
     "未命名 1.md",
     "未命名.md",
     "日报prompt.md",
     "日报.md",
-    "请问请问.md",
-    "竞品调研.md",
-    "规划草稿.md",
-    "工作收纳.md",
-    "个人情况.md",
     "草稿.md",
     "部署prompt.md",
     "opitor prompt/IOS发包.md",
     "英语学习/1224.md",
     "file:/Users/edy/Desktop/外贸/AI拓客竞品分析-任务执行与结果沉淀.md",
     "个人收藏/SSS/Heiliaowang.md",
-    "file:/Users/edy/Desktop/外贸/env.md",
-    "file:/Users/edy/Desktop/MyOptio/docs/product/fumeng-ai-lead-generation-competitor.md",
-    "英语学习/阅读.md",
-    "A.md",
-    "okr.md",
-    "Pasted image 20261221101346.png",
     "未命名",
     "opitor prompt",
     "Pasted image 20261020171859.png",
