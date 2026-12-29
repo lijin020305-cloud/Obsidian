@@ -12,3 +12,7 @@
 
 本地控制台凭证
 80d5651b08d74ee1acf170b9e3896e50
+
+仓库已有 **React Native／Mac Catalyst 原生版 2.0.1（205）**，入口在 `mobile/macos/`，这才对应新版 Mac 客户端。
+
+Release构建

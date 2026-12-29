@@ -120,7 +120,7 @@
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -299,24 +299,27 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "cfecc2847c2ba655",
+  "active": "ffb2b3140f4281ea",
   "lastOpenFiles": [
-    "opitor prompt/staging部署.md",
-    "opitor prompt/文件预览器的备份prompt.md",
+    "竞品调研.md",
+    "file:/Users/edy/Desktop/外贸/AI拓客竞品分析-任务执行与结果沉淀.md",
+    "opitor prompt/call-livekit分支prompt.md",
+    "opitor prompt/IOS发包.md",
+    "英语学习/1224.md",
+    "问题汇总115.md",
     "工作收纳.md",
+    "opitor prompt/文件预览器的备份prompt.md",
+    "opitor prompt/staging部署.md",
     "个人情况.md",
     "规划草稿.md",
     "计划清单.md",
-    "竞品调研.md",
     "请问请问.md",
-    "问题汇总115.md",
     "A.md",
     "commit+push prompt.md",
     "okr.md",
     "onboarding.md",
     "Pasted image 20261221101346.png",
     "file:/Users/edy/Desktop/外贸/Opitor 本地资料/prototypes/ai-customer-service-share/AI客服对话配置-同类产品调研.md",
-    "opitor prompt/call-livekit分支prompt.md",
     "file:/Users/edy/Desktop/外贸/Opitor 本地资料/prototypes/ai-customer-service-share/README.md",
     "未命名 1.md",
     "未命名.md",
@@ -324,9 +327,6 @@
     "日报.md",
     "草稿.md",
     "部署prompt.md",
-    "opitor prompt/IOS发包.md",
-    "英语学习/1224.md",
-    "file:/Users/edy/Desktop/外贸/AI拓客竞品分析-任务执行与结果沉淀.md",
     "个人收藏/SSS/Heiliaowang.md",
     "未命名",
     "opitor prompt",
