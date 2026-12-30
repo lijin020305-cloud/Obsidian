@@ -168,8 +168,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "right": {
     "id": "3d82e69ee650d67a",
@@ -286,10 +285,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "96204901845aaadf",
+  "active": "0c97a9df3dfd13c3",
   "lastOpenFiles": [
-    "BMS日报.md",
+    "opitor prompt/mac os打包原生包.md",
     "工作记录2027.md",
+    "BMS日报.md",
     "file:/Users/edy/Desktop/外贸/AI拓客竞品分析-任务执行与结果沉淀.md",
     "竞品调研.md",
     "opitor prompt/IOS发包.md",
@@ -314,7 +314,6 @@
     "未命名 1.md",
     "未命名.md",
     "日报prompt.md",
-    "草稿.md",
     "未命名",
     "opitor prompt",
     "Pasted image 20261020171859.png",
