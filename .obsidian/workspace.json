@@ -22,20 +22,6 @@
             }
           },
           {
-            "id": "02a2dd5ba8890b05",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "工作收纳.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "工作收纳"
-            }
-          },
-          {
             "id": "ffb2b3140f4281ea",
             "type": "leaf",
             "state": {
@@ -51,20 +37,6 @@
           },
           {
             "id": "e5488ab42cff65be",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Mac OS开发prompt.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Mac OS开发prompt"
-            }
-          },
-          {
-            "id": "f5f0c4dba079a7ab",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -111,30 +83,30 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "file:/Users/edy/Desktop/外贸/AI拓客竞品分析-任务执行与结果沉淀.md",
+                "file": "BMS日报.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "AI拓客竞品分析-任务执行与结果沉淀"
+              "title": "BMS日报"
             }
           },
           {
-            "id": "0d5b26857fbd694d",
+            "id": "96204901845aaadf",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "竞品调研.md",
+                "file": "工作记录2027.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "竞品调研"
+              "title": "工作记录2027"
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 6
       }
     ],
     "direction": "vertical"
@@ -196,7 +168,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "right": {
     "id": "3d82e69ee650d67a",
@@ -313,17 +286,19 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "e5488ab42cff65be",
+  "active": "96204901845aaadf",
   "lastOpenFiles": [
-    "opitor prompt/文件预览器的备份prompt.md",
-    "Mac OS开发prompt.md",
-    "竞品调研.md",
+    "BMS日报.md",
+    "工作记录2027.md",
     "file:/Users/edy/Desktop/外贸/AI拓客竞品分析-任务执行与结果沉淀.md",
-    "opitor prompt/call-livekit分支prompt.md",
+    "竞品调研.md",
     "opitor prompt/IOS发包.md",
-    "英语学习/1224.md",
+    "opitor prompt/call-livekit分支prompt.md",
+    "opitor prompt/文件预览器的备份prompt.md",
     "问题汇总115.md",
     "工作收纳.md",
+    "Mac OS开发prompt.md",
+    "英语学习/1224.md",
     "opitor prompt/staging部署.md",
     "个人情况.md",
     "规划草稿.md",
@@ -339,9 +314,7 @@
     "未命名 1.md",
     "未命名.md",
     "日报prompt.md",
-    "日报.md",
     "草稿.md",
-    "部署prompt.md",
     "未命名",
     "opitor prompt",
     "Pasted image 20261020171859.png",
