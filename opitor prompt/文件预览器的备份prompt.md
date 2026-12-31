@@ -16,3 +16,14 @@
 仓库已有 **React Native／Mac Catalyst 原生版 2.0.1（205）**，入口在 `mobile/macos/`，这才对应新版 Mac 客户端。
 
 Release构建
+
+
+  
+2010608671
+  
+Channel ID
+2010608671
+Channel secret
+fe516c8a47edb450a1bd445be238b61a
+
+BIsgexxJxN2U6v0vOoYp+d9FloCYb0K3H/gr9txKKeyzZKYUBzgJIeg6L++vyG+Yt0NWhLelOISZDWb0fk4jmVY4+A2XIElhlOCiOKCQKvASIQNI2d0xZer/SgTWEXaRL1VH/JcrSFAbZpjVx5RQuAdB04t89/1O/w1cDnyilFU=

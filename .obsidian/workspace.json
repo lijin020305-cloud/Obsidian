@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "opitor prompt/call-livekit分支prompt.md",
+                "file": "opitor prompt/mac os打包原生包.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "call-livekit分支prompt"
+              "title": "mac os打包原生包"
             }
           },
           {
@@ -120,7 +120,7 @@
             }
           }
         ],
-        "currentTab": 7
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -299,22 +299,23 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "76bca39f836a2bf5",
+  "active": "e5488ab42cff65be",
   "lastOpenFiles": [
-    "工作记录2027.md",
+    "opitor prompt/call-livekit分支prompt.md",
     "opitor prompt/Mac OS和APP原生本地预览.md",
     "opitor prompt/mac os打包原生包.md",
+    "opitor prompt/文件预览器的备份prompt.md",
+    "opitor prompt/IOS发包.md",
+    "opitor prompt/staging部署.md",
+    "file:/private/tmp/opitor-raster.ExN1/livekit/docs/product/mac-catalyst-signing-materials.md",
+    "工作记录2027.md",
     "BMS日报.md",
     "file:/Users/edy/Desktop/外贸/AI拓客竞品分析-任务执行与结果沉淀.md",
     "竞品调研.md",
-    "opitor prompt/IOS发包.md",
-    "opitor prompt/call-livekit分支prompt.md",
-    "opitor prompt/文件预览器的备份prompt.md",
     "问题汇总115.md",
     "工作收纳.md",
     "Mac OS开发prompt.md",
     "英语学习/1224.md",
-    "opitor prompt/staging部署.md",
     "个人情况.md",
     "规划草稿.md",
     "计划清单.md",
@@ -327,7 +328,6 @@
     "file:/Users/edy/Desktop/外贸/Opitor 本地资料/prototypes/ai-customer-service-share/AI客服对话配置-同类产品调研.md",
     "file:/Users/edy/Desktop/外贸/Opitor 本地资料/prototypes/ai-customer-service-share/README.md",
     "未命名 1.md",
-    "未命名.md",
     "未命名",
     "opitor prompt",
     "Pasted image 20261020171859.png",
